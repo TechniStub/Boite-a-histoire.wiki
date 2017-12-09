@@ -21,7 +21,7 @@ Les Contributeurs sont :
 - Christophe de Sabbata (mail : christophe(at)technistub.org )
 
 Ce projet a été commenté et documenté par Christophe de Sabbata (merci de votre indulgence quand aux fautes orthographes et de grammaires pouvant subsister).
-La maquette de travail à également été réalisé par Christophe.
+La maquette de travail a également été réalisé par Christophe.
 
 Dans le cadre d'un projet avec la Médiathèque de Mulhouse, nous avons préparés et co-animés avec le personnel de la Bibliothèque un atelier où des enfants on pu participer à la décoration et l'assemblage des boites à histoires, mais également au montage électronique, afin de faire 7 boîtes pour chacune des 7 bibliothèque de l'agglomération de Mulhouse, elles ont reçu le nom officiel de "Textes en boîte"
 
