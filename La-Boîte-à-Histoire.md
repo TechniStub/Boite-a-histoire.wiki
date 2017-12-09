@@ -93,6 +93,7 @@ Si vous souhaitez personnaliser certains textes d'impression contenue directemen
 - ï par \x8B
 - ç par \x87
 
+Pour l'assemblage, il vous faudra suivre le plan de montage, mais également le site Adafruit pour assembler le module Datalogger : https://learn.adafruit.com/adafruit-data-logger-shield/installing-the-headers#
 
 Belles réalisations à tous.
 
