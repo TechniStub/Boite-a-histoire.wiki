@@ -1,9 +1,10 @@
-# Plan de montage 
+# Préparation
 
 - préparez le carte Datalogger selon le mode opératoire d'Adafruit : https://learn.adafruit.com/adafruit-data-logger-shield/installing-the-headers
 
-
-En vous aidant du dessin ci dessous : 
+# Câblage
+En vous aidant du dessin ci dessous, et avec un fer à souder : 
+![](https://github.com/TechniStub/Boite-a-histoire/blob/master/tuto2.png)
 - placer la résistance de 10Kohms entre la pin identifié 2 sur le haut de la carte et la pin de masse du connecteur ICSP.
 
 - utilisez 2 zones de la carte Datalogger pour placer un regroupement des +5V à gauche, et des masses à droite.
@@ -24,3 +25,22 @@ En vous aidant du dessin ci dessous :
 
 - enfin reliez les bornes + et - venant du transformateur d'alimentation (utilisez un multimètre ou un testeur) vers les zones +5V et masse de la carte.
 
+# montage final
+
+- Connectez la carte Datalogger sur la carte Arduino méga en respectant le sens de montage
+![](https://github.com/TechniStub/Boite-a-histoire/blob/master/tuto3.png)
+
+- mettez la pile en place, 
+
+- Fixez l'imprimante au dessus de la boîte en vous aidant de ce schémas : 
+![](https://github.com/TechniStub/Boite-a-histoire/blob/master/tuto4.png)
+
+- insérez la carte SD préalablement préparée dans le lecteur de la carte Datalogger,
+
+- branchez le bloc secteur,
+
+- uploadez le programme dans la carte Arduino méga2560
+
+- testez
+
+- si tout est Ok, terminez l'assemblage de la boîte et bonne lecture 👍 
