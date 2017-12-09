@@ -3,8 +3,9 @@
 - préparez le carte Datalogger selon le mode opératoire d'Adafruit : https://learn.adafruit.com/adafruit-data-logger-shield/installing-the-headers
 
 # Câblage
-En vous aidant du dessin ci dessous, et avec un fer à souder : 
+En vous aidant du dessin ci-dessous, et avec un fer à souder : 
 ![](https://github.com/TechniStub/Boite-a-histoire/blob/master/tuto2.png)
+
 - placer la résistance de 10Kohms entre la pin identifié 2 sur le haut de la carte et la pin de masse du connecteur ICSP.
 
 - utilisez 2 zones de la carte Datalogger pour placer un regroupement des +5V à gauche, et des masses à droite.
@@ -39,8 +40,8 @@ En vous aidant du dessin ci dessous, et avec un fer à souder :
 
 - branchez le bloc secteur,
 
-- uploadez le programme dans la carte Arduino méga2560
+- transférez le programme dans la carte Arduino méga2560 avec l'interface IDE Arduino,
 
-- testez
+- testez !
 
 - si tout est Ok, terminez l'assemblage de la boîte et bonne lecture 👍 
