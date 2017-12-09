@@ -11,4 +11,13 @@ Pour réaliser votre boîte à histoire il faut le matériel suivant :
 - **1 imprimante Thermique Adafruit** : https://boutique.semageek.com/fr/691-mini-imprimante-thermique.html?search_query=thermique&results=26
 - **quelques rouleaux de papier pour imprimante thermique** de largeur 2,25" en rouleau de 50ft (15 metres) : https://boutique.semageek.com/fr/692-rouleau-de-papier-thermique-largeur-225-longueur-50-ft.html
 - **1 bloc secteur 5V 2,5A** (ceux pour raspberry Pi conviennent parfaitement, il faudra juste couper la fiche) : https://boutique.semageek.com/fr/723-alimentation-raspberry-pi3-5v-25a-micro-usb.html
-- **1 boitier** pour tout y mettre : le fichier de découpe laser est joint dans ce Github. Nous avons réalisée la découpe sur une Epilog Helix60
+- **1 boitier** pour tout y mettre : le fichier de découpe laser au format .svg est joint à ce tutoriel. Nous avons réalisée la découpe sur une Epilog Helix60.
+
+Les pièces qui constituent le boîtier sont réalisées par découpe laser dans une plaque de contreplaqué d'épaisseur 5mm (nous utilisons des plaques de 610*455mm, format maxi de la machine laser que nous avons utilisé).
+
+Il vous faudra également des vis à bois à têtes fraisées PZ1 de diamètre 3mm par longueur 16mm.
+
+Ainsi que de tasseaux de sapin de 13*13mm (que vous pouvez trouver en longueur de 2,5m auprès de LeroyMerlin) coupé en longueurs de :
+- 4 pièces de 114mm de long,
+- 4 pièces de 190mm de long,
+- et 4 pièces de 64mm de long.
